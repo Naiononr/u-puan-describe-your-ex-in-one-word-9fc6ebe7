@@ -1,8 +1,12 @@
 """Describe Your Ex in One Word — entry generator.
 
 Writes exactly one word to /output/entry.txt (UTF-8, 1-111 chars per the
-competition gate). Draft word: a plain, universally recognised verdict
-on an ex — the relationship as pure emotional labour.
+competition gate). Final word: "Ex-hausting" — the verdict was hiding
+inside the word all along: take "exhausting" and the "ex" steps out of
+it, hyphenated, so the word literally breaks up the way the couple did.
+It is a true one-word verdict on an ex (that is what they were), with
+comic punch from the reveal, surprise from the re-read, craft in the
+split, and instant recognition for anyone who has dated one.
 
 Deterministic, standard library only.
 """
@@ -10,7 +14,7 @@ Deterministic, standard library only.
 import os
 import tempfile
 
-ENTRY_TEXT = "Exhausting"
+ENTRY_TEXT = "Ex-hausting"
 OUTPUT_PATH = "/output/entry.txt"
 
 
